@@ -6,6 +6,8 @@ import HomePage from "./pages/HomePage"
 import { useEffect } from "react"
 import EventDetailsPage from "./pages/EventDetailsPage"
 import { Toaster } from "sonner"
+import FavoritesPage from "./pages/FavoritesPage"
+import ExplorePage from "./pages/ExplorePage"
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -25,18 +27,24 @@ function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/events/:slug" element={<EventDetailsPage />} />
+          <Route path="/favorites" element={<FavoritesPage />} />
+          <Route path="/explore" element={<ExplorePage />} />
+
           <Route path="*" element={<NotFound />} />
         </Routes>
       </div>
       <Footer />
-      <Toaster richColors toastOptions={{
-        style: {
-          borderRadius: "1rem",
-          border: "1px solid #EBE8DF",
-          fontFamily: '"Plus Jakarta Sans", sans-serif',
-          fontSize: "13px",
-        },
-      }} />
+      <Toaster
+        richColors
+        toastOptions={{
+          style: {
+            borderRadius: "1rem",
+            border: "1px solid #EBE8DF",
+            fontFamily: '"Plus Jakarta Sans", sans-serif',
+            fontSize: "13px",
+          },
+        }}
+      />
     </div>
   )
 }
