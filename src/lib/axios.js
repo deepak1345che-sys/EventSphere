@@ -11,7 +11,7 @@ api.interceptors.request.use(
 }, (err) => { })
 
 api.interceptors.response.use((response) => {
-    return response.data.data;
+    return response.data;
 }, (err) => { })
 
 export default api;
