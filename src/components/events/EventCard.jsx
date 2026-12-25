@@ -11,7 +11,7 @@ export function handleFavourites(e, event, dispatch, isFavorite) {
   if(!isFavorite) {
     toast.success(`Saved "${event?.title}" to your collection`)
   }else {
-    toast.success(`Removed "${event?.title}" to your collection`)
+    toast.info(`Removed "${event?.title}" to your collection`)
   }
 }
 
