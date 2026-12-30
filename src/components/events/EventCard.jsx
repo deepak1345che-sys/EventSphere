@@ -1,6 +1,6 @@
 import { Bookmark, Calendar1 } from "lucide-react";
 import { Link } from "react-router";
-import { formatEventDate, formatPrice } from "@/lib/utils";
+import { formatEventDate, formatPrice } from "@/components/lib/utils";
 import { useDispatch, useSelector } from "react-redux";
 import { toggleFavourites } from "@/store/slices/favouritesSlice";
 import { toast } from "sonner";

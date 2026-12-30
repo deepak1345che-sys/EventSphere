@@ -1,7 +1,7 @@
 import { handleFavourites } from '@/components/events/EventCard';
 import EventReviewSection from '@/components/events/EventReviewSection';
-import api from '@/lib/axios';
-import { formatEventDate, formatEventTimeRange, formatPrice, getDaysRemaining } from '@/lib/utils';
+import api from '@/components/lib/axios';
+import { formatEventDate, formatEventTimeRange, formatPrice, getDaysRemaining } from '@/components/lib/utils';
 import { Bookmark, Calendar, Check, Clock, MapPin, Share2, Shield, Sparkles, User } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';

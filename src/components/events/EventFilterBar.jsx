@@ -1,31 +1,16 @@
-import { setIsPaid, setFormat } from "@/store/slices/filterSlice";
-import { useDispatch, useSelector } from "react-redux";
-import { useSearchParams } from "react-router";
+import { useEventFilters } from "@/hooks/useEventFilters";
+
 
 export default function EventFilterBar() {
-    const dispatch = useDispatch()
-    const filters = useSelector((state) => state.filters)
-    const [searchParams, setSearchParams] = useSearchParams()
 
-    function updateParams(updates) {
-        const params = new URLSearchParams(searchParams);
-        Object.entries(updates).forEach(([key, val]) => {
-            if (val !== undefined && val !== "" && val !== null) {
-                params.set(key, String(val));
-            } else {
-                params.delete(key)
-            }
-        })
-        setSearchParams(params)
-    }
+    const { updateParams , searchParams, filters} = useEventFilters()
+
 
     function handleFormatChange(format) {
-        dispatch(setFormat(format))
         updateParams({ format: format })
     }
 
     function handleIsPaid(entry) {
-        dispatch(setIsPaid(entry))
         updateParams({ isPaid: entry })
 
     }

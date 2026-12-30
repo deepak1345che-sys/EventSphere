@@ -3,7 +3,7 @@ import EventCard from '@/components/events/EventCard';
 import FeaturedCarousel from '@/components/events/FeaturedCarousel';
 
 import { Button } from '@/components/ui/button'
-import api from '@/lib/axios';
+import api from '@/components/lib/axios';
 import { ArrowRight, Briefcase, ChevronRight, Compass, Cpu, Flame, GraduationCap, Music, Palette, Sparkles, Tag, Trophy } from 'lucide-react'
 import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router'

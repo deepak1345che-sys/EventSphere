@@ -1,4 +1,4 @@
-import { getDays } from "@/lib/utils";
+import { getDays } from "@/components/lib/utils";
 import { MessageSquare, Star } from "lucide-react";
 
 export default function EventReviewSection({ reviews, averageRating, numReviews }) {

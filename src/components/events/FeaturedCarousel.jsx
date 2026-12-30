@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router";
 import { Badge } from "@/components/ui/badge";
-import { formatPrice , formatEventDate} from "@/lib/utils";
+import { formatPrice , formatEventDate} from "@/components/lib/utils";
 import { Button } from "../ui/button";
 
 function FeaturedCarousel({ events }) {

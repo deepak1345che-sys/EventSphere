@@ -1,5 +1,6 @@
 export { cn } from "cn"
 import { format, formatDistanceToNow, parseISO } from "date-fns";
+
 export function formatPrice(amount, currency = "INR") {
     const value = Number(amount);
     if (!value) return "Free";
